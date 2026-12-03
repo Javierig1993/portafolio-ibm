@@ -370,7 +370,7 @@
     IBM <span>Hardware</span> Portfolio
   </div>
   <div class="nav-year">
-    <img src="nexsys-logo-dark-2023 2 1 (1).png" alt="Nexsys" class="logo-nexsys">
+    <img src="../imagenes/nexsys-logo-dark-2023 2 1 (1).png" alt="Nexsys" class="logo-nexsys">
   </div>
 </header>
 
@@ -390,8 +390,6 @@
 
 <!-- NIVEL 2: Sub-navegación por categoría -->
 <div id="subnav-ai" class="subnav-bar">
-  <button class="seg-btn btn-flash"  onclick="show('flash','ai')"  >💾 FlashSystem</button>
-  <button class="seg-btn btn-swai"   onclick="show('swai','ai')"   >⚙️ Intelligence Control</button>
   <button class="seg-btn btn-scale"  onclick="show('scale','ai')"  >📦 Storage Scale</button>
 </div>
 <div id="subnav-hybrid" class="subnav-bar">
@@ -399,8 +397,10 @@
 </div>
 <div id="subnav-power" class="subnav-bar" style="display:none;"></div>
 <div id="subnav-resil" class="subnav-bar">
-  <button class="seg-btn btn-swresil" onclick="show('swresil','resil')">📼 IBM Library Software</button>
-  <button class="seg-btn btn-library"  onclick="show('library','resil')" >🗄️ Library</button>
+  <button class="seg-btn btn-flash"   onclick="show('flash','resil')"   >💾 FlashSystem</button>
+  <button class="seg-btn btn-swai"    onclick="show('swai','resil')"    >⚙️ Intelligence Control</button>
+  <button class="seg-btn btn-swresil" onclick="show('swresil','resil')" >📼 IBM Library Software</button>
+  <button class="seg-btn btn-library" onclick="show('library','resil')" >🗄️ Library</button>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════
@@ -463,7 +463,7 @@
       </tbody>
     </table>
   </div>
-  <p style="font-size:.8rem;color:var(--mgray);text-align:right;">IBM Power11 · Especificaciones sujetas a configuración · 2026</p>
+  <p style="font-size:.8rem;color:var(--mgray);text-align:right;"></p>
 
   <div style="text-align:center;margin-top:1.5rem;">
     <a href="https://www.ibm.com/products/power?lnk=L0G" target="_blank"
@@ -482,7 +482,7 @@
     <div class="sec-icon" style="background:#00627222;">💾</div>
     <div>
       <h2>IBM FlashSystem</h2>
-      <p>Almacenamiento NVMe all-flash redefinido — FlashCore Module 5 &amp; FlashSystem.ai</p>
+      <p>Almacenamiento NVMe all-flash redefinido</p>
     </div>
   </div>
 
@@ -501,7 +501,7 @@
         <li>Inteligencia embebida para detección de ransomware en tiempo real (ML on-chip)</li>
         <li>Mayor densidad por slot vs. NVMe estándar</li>
         <li>Reduce latencia y aumenta IOPS frente a generaciones anteriores</li>
-        <li>Compatible con FlashSystem 5600, 7600 y 9600</li>
+        <li>Compatible con FlashSystem C300, 5600, 7600 y 9600</li>
       </ul>
     </div>
     <div class="panel">
@@ -516,7 +516,7 @@
   </div>
 
   <!-- Tabla NVMe -->
-  <div class="divlabel">Sistemas FlashSystem NVMe — Q1 2026</div>
+  <div class="divlabel">Sistemas FlashSystem NVMe</div>
   <div class="tbl-wrap">
     <table>
       <thead>
@@ -564,7 +564,7 @@
     <div class="sec-icon" style="background:#5B21B622;">📦</div>
     <div>
       <h2>IBM Storage Scale</h2>
-      <p>Sistema de archivos paralelo distribuido GPFS — desde HPC hasta AI a escala de exabytes</p>
+      <p>Sistema de archivos paralelo distribuido GPFS</p>
     </div>
   </div>
 
@@ -593,23 +593,21 @@
           <th>Detalle</th>
           <th>Scale System 3500</th>
           <th>Scale System 6000</th>
-          <th>ESS 3500</th>
-          <th>ESS Management Server</th>
         </tr>
       </thead>
       <tbody>
-        <tr><td>MTM / Modelo</td>          <td>5141-FN2</td>                      <td>5147-106 (ESS 5000)</td>           <td>5147-102</td>                    <td>x86 / cualquier HW</td></tr>
-        <tr><td>Tipo de Media</td>          <td>NVMe SSD (PCIe Gen4)</td>          <td>All-NVMe (PCIe Gen5)</td>          <td>NVMe + HDD (híbrido)</td>         <td>HDD / SSD / NVMe</td></tr>
-        <tr><td>CPU por Canister</td>       <td>AMD EPYC 7642 (48c)</td>           <td class="highlight">IBM Power11 (2S)</td><td>IBM Power11</td>             <td>x86 / Intel Xeon</td></tr>
-        <tr><td>RAM por Canister</td>       <td>512 GB o 1 TB</td>                 <td class="highlight">2 TB (expandible)</td><td>512 GB – 1 TB</td>          <td>Según servidor host</td></tr>
-        <tr><td>Slots de Drives</td>        <td>12 o 24 NVMe (2.5")</td>           <td>24 NVMe (2.5") por encl.</td>      <td>24 NVMe + exp. HDD</td>          <td>Flexible</td></tr>
-        <tr><td>Capacidad Máxima</td>       <td>Hasta 720 TB raw</td>              <td class="highlight">Hasta 6+ PB raw</td><td>Hasta varios PBs</td>         <td>Escala a exabytes</td></tr>
-        <tr><td>Red Alta Velocidad</td>     <td>IB HDR 200 Gb / 100 GbE</td>      <td class="highlight">IB NDR 400 Gb / 200 GbE</td><td>IB HDR 200 Gb / 100 GbE</td><td>IB / 100 GbE / RoCE</td></tr>
-        <tr><td>PCIe Slots/Canister</td>    <td>4× PCIe Gen4 x16</td>             <td>PCIe Gen5 alta densidad</td>       <td>PCIe Gen4/Gen5</td>               <td>Según HBA instalado</td></tr>
-        <tr><td>RAID soportado</td>         <td>8+2P, 8+3P, 3/4-way Rep.</td>     <td>8+2P, 8+3P, Replication</td>      <td>8+2P, 8+3P, Replication</td>     <td>Según config. GPFS</td></tr>
-        <tr><td>Rack Units</td>             <td>2U por enclosure</td>              <td>2U por enclosure</td>              <td>2U por enclosure</td>             <td>Flexible</td></tr>
-        <tr><td>Alimentación</td>           <td>2× 2000 W, 200–240 V AC</td>      <td>2× PSU redundantes</td>           <td>2× PSU redundantes</td>           <td>Según servidor host</td></tr>
-        <tr><td>Caso de Uso Principal</td>  <td>HPC NVMe / AI moderado</td>       <td class="highlight">AI/ML / Deep Learning / HPC</td><td>HPC Capacity / Analytics</td><td>Consolidación / Archivos</td></tr>
+        <tr><td>MTM / Modelo</td>          <td>5141-FN2</td>                      <td>5147-106 (ESS 5000)</td></tr>
+        <tr><td>Tipo de Media</td>          <td>NVMe SSD (PCIe Gen4)</td>          <td>All-NVMe (PCIe Gen5)</td></tr>
+        <tr><td>CPU por Canister</td>       <td>AMD EPYC 7642 (48c)</td>           <td class="highlight">IBM Power11 (2S)</td></tr>
+        <tr><td>RAM por Canister</td>       <td>512 GB o 1 TB</td>                 <td class="highlight">2 TB (expandible)</td></tr>
+        <tr><td>Slots de Drives</td>        <td>12 o 24 NVMe (2.5")</td>           <td>24 NVMe (2.5") por encl.</td></tr>
+        <tr><td>Capacidad Máxima</td>       <td>Hasta 720 TB raw</td>              <td class="highlight">Hasta 6+ PB raw</td></tr>
+        <tr><td>Red Alta Velocidad</td>     <td>IB HDR 200 Gb / 100 GbE</td>      <td class="highlight">IB NDR 400 Gb / 200 GbE</td></tr>
+        <tr><td>PCIe Slots/Canister</td>    <td>4× PCIe Gen4 x16</td>             <td>PCIe Gen5 alta densidad</td></tr>
+        <tr><td>RAID soportado</td>         <td>8+2P, 8+3P, 3/4-way Rep.</td>     <td>8+2P, 8+3P, Replication</td></tr>
+        <tr><td>Rack Units</td>             <td>2U por enclosure</td>              <td>2U por enclosure</td></tr>
+        <tr><td>Alimentación</td>           <td>2× 2000 W, 200–240 V AC</td>      <td>2× PSU redundantes</td></tr>
+        <tr><td>Caso de Uso Principal</td>  <td>HPC NVMe / AI moderado</td>       <td class="highlight">AI/ML / Deep Learning / HPC</td></tr>
       </tbody>
     </table>
   </div>
@@ -631,7 +629,7 @@
     <div class="sec-icon" style="background:#0043CE22;">⚙️</div>
     <div>
       <h2>IBM Storage Intelligence Control</h2>
-      <p>Software de gestión centralizada para sistemas FlashSystem all-flash NVMe</p>
+      <p>Software de gestión centralizada para sistemas FlashSystem</p>
     </div>
   </div>
 
@@ -639,14 +637,14 @@
     <span style="font-size:2rem;">💾</span>
     <div>
       <div style="font-size:1.2rem;font-weight:800;color:var(--navy);">IBM Storage Software</div>
-      <div style="font-size:.9rem;color:var(--mgray);">Para sistemas FlashSystem all-flash NVMe — datos activos calientes y tibios</div>
+      <div style="font-size:.9rem;color:var(--mgray);">Para sistemas FlashSystem</div>
     </div>
   </div>
 
   <div class="info-box">
     <strong>IBM Storage Intelligence Control</strong><br>
     Es el software de gestión centralizada incluido en los sistemas IBM FlashSystem. Actúa como licencia "unificadora" que activa todos los módulos avanzados del sistema. Incluye 5 años de SWMA.<br><br>
-    <strong>Licenciamiento:</strong> Por dispositivo (per storage device)
+    <strong>Licenciamiento:</strong> Por dispositivo
   </div>
 
   <div class="divlabel">Capacidades incluidas</div>
@@ -728,7 +726,7 @@
     <div class="sec-icon" style="background:#7c3aed22;">📼</div>
     <div>
       <h2>IBM Library Software</h2>
-      <p>Software de gestión para librerías de cinta LTO-9 — datos fríos, archivo y cumplimiento regulatorio</p>
+      <p>Software de gestión para librerías de cinta LTO-9</p>
     </div>
   </div>
 
@@ -803,13 +801,13 @@
     <div class="sec-icon" style="background:#00547222;">🗄️</div>
     <div>
       <h2>IBM Library — Tape Portfolio</h2>
-      <p>Drives standalone y librerías LTO-9 · TS2290 · TS2900 · TS4300 · TS4500 · Diamondback</p>
+      <p>Drives standalone y librerías</p>
     </div>
   </div>
 
   <div class="info-box">
     <strong>¿Por qué IBM Tape Library?</strong><br>
-    La familia de librerías y drives de cinta IBM cubre desde backups económicos para PYME hasta repositorios de exabytes con IA integrada. Todos los modelos comparten cifrado <strong>AES-256 por hardware</strong>, soporte <strong>LTO-9 nativo</strong> (18 TB/cart. nativos, 45 TB comprimidos) y air-gap físico para protección inmune al ransomware remoto. IBM es el único fabricante que integra drives, librerías y software de gestión de extremo a extremo.
+    La familia de librerías y drives de cinta IBM cubre desde backups económicos para PYME hasta repositorios de exabytes con IA integrada. Todos los modelos comparten cifrado <strong>AES-256 por hardware</strong>, soporte <strong>(LTO-8/LTO-9/LTO-10)</strong>  y air-gap físico para protección inmune al ransomware remoto. IBM es el único fabricante que integra drives, librerías y software de gestión de extremo a extremo.
   </div>
 
   <div class="divlabel">Ventajas del portafolio de cinta IBM</div>
@@ -818,12 +816,12 @@
     <div class="pill"><span class="pi">💰</span><span><strong>TCO 5× menor</strong> — Vs. object storage en nube para retención &gt;3 años, sin costos egress</span></div>
     <div class="pill"><span class="pi">⚡</span><span><strong>0 W inactivo</strong> — Cero consumo energético cuando el cartucho no está en uso</span></div>
     <div class="pill"><span class="pi">🔑</span><span><strong>AES-256 hardware</strong> — Cifrado por cartucho sin impacto en velocidad</span></div>
-    <div class="pill"><span class="pi">📜</span><span><strong>WORM &amp; cumplimiento</strong> — SEC, FINRA, HIPAA, GDPR certificados (TS4500)</span></div>
-    <div class="pill"><span class="pi">🤖</span><span><strong>IA integrada</strong> — Gestión predictiva del ciclo de vida (Diamondback)</span></div>
+    <div class="pill"><span class="pi">📜</span><span><strong>WORM &amp; cumplimiento</strong> — SEC, FINRA, HIPAA, GDPR certificados </span></div>
+    <div class="pill"><span class="pi">🤖</span><span><strong>IA integrada</strong> — Gestión predictiva del ciclo de vida </span></div>
   </div>
 
   <!-- Tabla comparativa — AL INICIO -->
-  <div class="divlabel">Comparativa — TS2290 · TS2900 · TS4300 · TS4500 · Diamondback</div>
+  <div class="divlabel">Comparativa</div>
   <div class="tbl-wrap">
     <table>
       <thead>
@@ -839,18 +837,18 @@
       <tbody>
         <tr><td>Tipo</td>               <td>Drive standalone</td>     <td>Librería 1U</td>        <td>Librería Mid-Range</td>  <td>Librería Enterprise</td>       <td class="highlight">Librería Next-Gen AI</td></tr>
         <tr><td>Factor de forma</td>    <td>3U Full-Height</td>       <td>1U rack</td>            <td>2U modular</td>          <td>10U+ multi-frame</td>          <td>Alta densidad</td></tr>
-        <tr><td>Drives máximos</td>     <td>1 (standalone)</td>       <td>1 drive LTO-9</td>      <td>6 drives LTO-9</td>      <td class="highlight">512 drives</td><td>Alta densidad</td></tr>
-        <tr><td>Slots cartuchos</td>    <td>Manual (1 a la vez)</td>  <td>15 slots</td>           <td>60–360+ slots</td>       <td class="highlight">18,000+</td>  <td>Alta densidad</td></tr>
+        <tr><td>Drives máximos</td>     <td>1 (standalone)</td>       <td>1 drive LTO-9</td>      <td>3 drives LTO-9</td>      <td class="highlight">275 drives</td><td>Alta densidad</td></tr>
+        <tr><td>Slots cartuchos</td>    <td>Manual (1 a la vez)</td>  <td>15 slots</td>           <td>60 slots</td>             <td class="highlight">650 slots</td>  <td>Alta densidad</td></tr>
         <tr><td>Capacidad máxima</td>   <td>18 TB/cart.</td>          <td>270 TB nativos</td>     <td>2.3 PB nativos</td>      <td class="highlight">2.8 EB nativos</td><td class="highlight">Exabytes (50 TB/cart.)</td></tr>
         <tr><td>Velocidad</td>          <td>400 MB/s</td>             <td>400 MB/s</td>           <td>400 MB/s</td>            <td>400 MB/s</td>                  <td class="highlight">&gt;500 MB/s</td></tr>
-        <tr><td>Interfaces</td>         <td>SAS 6Gb / USB 3.0</td>   <td>SAS 6Gb / FC 8Gb</td>  <td>SAS / FC 8Gb</td>        <td>FC 8/16 Gb</td>                <td class="highlight">FC 32Gb / 25 GbE</td></tr>
-        <tr><td>Automatización</td>     <td>No (manual)</td>          <td>Básica (robot 1U)</td>  <td>Sí (modular)</td>        <td>Sí (enterprise)</td>           <td>Sí + IA autónoma</td></tr>
+        <tr><td>Interfaces</td>         <td>SAS 6Gb / USB 3.0</td>   <td>SAS 6Gb / FC 8Gb</td>    <td>SAS / FC 8Gb</td>        <td>FC 8/16 Gb</td>                <td class="highlight">FC 32Gb / 25 GbE</td></tr>
+        <tr><td>Automatización</td>     <td>No (manual)</td>          <td>Básica (robot 1U)</td>  <td>modular</td>             <td>enterprise</td>                <td>Sí + IA autónoma</td></tr>
         <tr><td>WORM</td>               <td>LTO WORM</td>             <td>LTO WORM</td>           <td>LTO WORM</td>            <td class="highlight">Físico + virtual cert.</td><td>Next-gen</td></tr>
         <tr><td>Certificaciones</td>    <td>—</td>                    <td>—</td>                  <td>—</td>                   <td class="highlight">SEC · FINRA · HIPAA · GDPR</td><td>—</td></tr>
         <tr><td>IA integrada</td>       <td>—</td>                    <td>—</td>                  <td>—</td>                   <td>—</td>                         <td class="highlight">✔ Ciclo de vida AI</td></tr>
         <tr><td>Air-gap</td>            <td>Físico (manual)</td>      <td>Físico</td>             <td>Físico</td>              <td>Físico</td>                    <td>Físico</td></tr>
         <tr><td>Cifrado</td>            <td>AES-256</td>              <td>AES-256</td>            <td>AES-256</td>             <td>AES-256</td>                   <td>AES-256</td></tr>
-        <tr><td>Target</td>             <td>Data center intensivo</td><td>PYME / sucursal</td>   <td>Mediana empresa</td>     <td>Enterprise regulado</td>       <td class="highlight">AI / Hiperescala</td></tr>
+        <tr><td>Soporte LTO</td>        <td>LTO9</td>                 <td>LTO8/LTO9</td>          <td>LTO8/LTO9/LTO10</td>     <td>LTO8/LTO9/LTO10</td>           <td class="highlight">LTO8/LTO9/LTO10</td></tr>
       </tbody>
     </table>
   </div>
@@ -924,7 +922,7 @@
         <li><strong>Factor de forma:</strong> 2U por módulo (hasta 6 módulos)</li>
         <li><strong>Slots base:</strong> 60 cartuchos (expandible)</li>
         <li><strong>Slots máximos:</strong> Hasta 360+ cartuchos con expansión</li>
-        <li><strong>Drives máximos:</strong> 6 drives LTO-9</li>
+        <li><strong>Drives máximos:</strong> 3 drives LTO-9</li>
         <li><strong>Capacidad máxima:</strong> 2.3 PB nativos / 5.8 PB comprimidos</li>
         <li><strong>Velocidad:</strong> 400 MB/s por drive</li>
         <li><strong>Interfaces:</strong> SAS / FC 8 Gb</li>
@@ -952,8 +950,8 @@
       <h3>Especificaciones técnicas</h3>
       <ul>
         <li><strong>Factor de forma:</strong> Frame de 10U (múltiples frames escalables)</li>
-        <li><strong>Slots máximos:</strong> 18,000+ cartuchos</li>
-        <li><strong>Drives máximos:</strong> 512 drives LTO-9</li>
+        <li><strong>Slots máximos:</strong> 650 cartuchos</li>
+        <li><strong>Drives máximos:</strong> 275 drives LTO-9</li>
         <li><strong>Capacidad máxima:</strong> 2.8 EB nativos / 7 EB comprimidos</li>
         <li><strong>Velocidad:</strong> 400 MB/s por drive</li>
         <li><strong>Interfaces:</strong> FC 8/16 Gb</li>
@@ -1027,7 +1025,7 @@
     </table>
   </div>
 
-  <p style="font-size:.8rem;color:var(--mgray);text-align:right;">IBM Tape Library Portfolio · LTO-9 producción · Diamondback next-gen · 2026</p>
+  <p style="font-size:.8rem;color:var(--mgray);text-align:right;"> </p>
 
   <div style="text-align:center;margin-top:1.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
     <a href="https://www.ibm.com/products/lto-tape-drive" target="_blank"
@@ -1166,7 +1164,7 @@
         </ul>
       </div>
     </div>
-    <p style="font-size:.8rem;color:var(--mgray);text-align:right;">IBM Fusion HCI · ibm.com/products/storage-fusion · Oct 2025</p>
+    <p style="font-size:.8rem;color:var(--mgray);text-align:right;"> </p>
   </div><!-- /fusion-hci -->
 
   <!-- ── TAB 2: IBM Fusion ── -->
@@ -1224,7 +1222,7 @@
       <div class="pill"><span class="pi">🛡️</span><span><strong>DR para contenedores</strong> — Replicación y recovery a nivel de aplicación OpenShift</span></div>
       <div class="pill"><span class="pi">☁️</span><span><strong>Hybrid Cloud nativo</strong> — Misma interfaz para on-premises, edge y nube pública</span></div>
     </div>
-    <p style="font-size:.8rem;color:var(--mgray);text-align:right;">IBM Fusion (Spectrum Fusion) · Software container-native para OpenShift · 2026</p>
+    <p style="font-size:.8rem;color:var(--mgray);text-align:right;"></p>
   </div><!-- /fusion-sf -->
 
   <!-- ── TAB 3: Storage Fusion ── -->
@@ -1303,7 +1301,7 @@
         </tbody>
       </table>
     </div>
-    <p style="font-size:.8rem;color:var(--mgray);text-align:right;">IBM Storage Fusion (BYOH) · Software HCI para hardware certificado · 2026</p>
+    <p style="font-size:.8rem;color:var(--mgray);text-align:right;"></p>
   </div><!-- /fusion-storage -->
 
   <div style="text-align:center;margin-top:1.5rem;">
@@ -1317,17 +1315,17 @@
 <!-- ══ FOOTER ═══════════════════════════════════════════════════════════════ -->
 <footer>
   <div class="footer-inner">
-    <img src="nexsys-logo-dark-2023 2 1 (1).png" alt="Nexsys" class="logo-nexsys">
-    <img src="ibm-brand-symbol-software-computer-logo-black-design-illustration-free-vector.webp" alt="IBM" class="logo-ibm" style="mix-blend-mode:screen; filter:invert(1);">
+    <img src="../imagenes/nexsys-logo-dark-2023 2 1 (1).png" alt="Nexsys" class="logo-nexsys">
+    <img src="../imagenes/ibm-brand-symbol-software-computer-logo-black-design-illustration-free-vector.webp" alt="IBM" class="logo-ibm" style="mix-blend-mode:screen; filter:invert(1);">
   </div>
 
 <script>
   // Mapeo: sección → categoría padre
   const catMap = {
-    flash:    'ai',
+    flash:    'resil',
     scale:    'ai',
     fusion:   'hybrid',
-    swai:     'ai',
+    swai:     'resil',
     power:    'power',
     swresil:  'resil',
     library:  'resil'
